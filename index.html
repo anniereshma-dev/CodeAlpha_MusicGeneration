@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAI | AI Music Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">♪ ISAI</div>
+        <p>AI MUSIC STUDIO</p>
+    </header>
+
+    <section class="hero">
+        <p>WELCOME TO THE WORLD OF AI MUSIC</p>
+
+        <h1>Create Your Own Symphony.</h1>
+
+        <p>
+            Turn your imagination into music.
+            Let artificial intelligence create something beautiful.
+        </p>
+
+        <button class="gold-button">
+            Explore Music
+        </button>
+    </section>
+    <section class="categories">
+    <h2>Choose Your Music Mood</h2>
+    <p>Every mood has its own melody.</p>
+
+    <div class="category-grid">
+
+        <div class="music-card">
+            <div class="music-icon">🎻</div>
+            <h3>Classical</h3>
+            <p>Timeless elegance</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">💗</div>
+            <h3>Romantic</h3>
+            <p>Melodies of love</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">🎬</div>
+            <h3>Cinematic</h3>
+            <p>Stories through sound</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">🎷</div>
+            <h3>Jazz</h3>
+            <p>Feel the rhythm</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">🌌</div>
+            <h3>Ambient</h3>
+            <p>Peaceful atmosphere</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">🎼</div>
+            <h3>Orchestral</h3>
+            <p>Grand soundscapes</p>
+        </div>
+
+        <div class="music-card">
+            <div class="music-icon">🎹</div>
+            <h3>Peaceful Piano</h3>
+            <p>Calm your mind</p>
+        </div>
+
+    </div>
+</section>
+<section class="generator">
+    <h2>Create Your Music</h2>
+    <p>Let your imagination become a melody.</p>
+
+    <div class="generator-box">
+
+        <label for="musicMood">Choose Your Mood</label>
+
+        <select id="musicMood">
+            <option value="classical">Classical</option>
+            <option value="romantic">Romantic</option>
+            <option value="cinematic">Cinematic</option>
+            <option value="jazz">Jazz</option>
+            <option value="ambient">Ambient</option>
+            <option value="orchestral">Orchestral</option>
+            <option value="piano">Peaceful Piano</option>
+        </select>
+
+        <button class="gold-button" id="generateBtn">
+            ✨ Generate Music
+        </button>
+
+        <div id="musicOutput"></div>
+
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
