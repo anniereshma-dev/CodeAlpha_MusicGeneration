@@ -1,0 +1,5 @@
+tensorflow
+numpy
+pretty_midi
+flask
+flask-cors
